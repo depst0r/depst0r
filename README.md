@@ -2,9 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=190&section=header&text=Sergey%20Panteleenko&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer&descAlignY=60&descSize=20" width="100%" alt="header"/>
 
-<a href="https://github.com/depst0r">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=FF6B6B&center=true&vCenter=true&width=640&lines=Привет!+Я+Сергей+👋;Превращаю+макеты+в+живые+интерфейсы;React+·+TypeScript+·+Vite;Открыт+к+предложениям+🚀" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=FF6B6B&center=true&vCenter=true&width=640&height=50&lines=Hi%2C+I%27m+Sergey;Frontend+Developer;React+%7C+TypeScript+%7C+Next.js;Open+to+work" alt="Typing SVG"/>
 
 <br><br>
 
@@ -30,14 +28,15 @@
 
 ## 👨‍💻 Коротко обо мне
 
-Frontend-разработчик. Верстаю аккуратно, пишу типизированный код на React и довожу проекты до релиза. Люблю, когда интерфейс быстрый, понятный и немного «живой».
+Frontend-разработчик. Верстаю аккуратно, пишу типизированный код на React и довожу проекты до релиза. Сейчас делаю приложения с ИИ-агентами: веб на Next.js и мобильную версию на React Native.
 
 ```ts
 const sergey = {
   role: "Frontend Developer",
   experience: "3+ года",
-  main: ["React", "TypeScript", "JavaScript"],
-  learning: ["Next.js", "GSAP", "Framer Motion"],
+  main: ["React", "TypeScript", "Next.js"],
+  mobile: "React Native + Expo",
+  learning: ["GSAP", "Framer Motion"],
   lookingFor: "интересные задачи и сильную команду",
 } as const;
 ```
@@ -46,21 +45,19 @@ const sergey = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,ts,js,html,css,sass,bootstrap,vite,git,github,figma,vscode&perline=12" alt="stack"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,sass,vite,git,github,figma&perline=12" alt="stack"/>
 
 </div>
 
-> Изучаю прямо сейчас: **Next.js**, **GSAP**, **Framer Motion**.
-
 ## 🚀 Проекты
 
-| Проект | Что это | Стек |
-|:--|:--|:--|
-| [**portfolio**](https://depst0r.github.io/portfolio) | Моё портфолио · [live demo](https://depst0r.github.io/portfolio) | JavaScript |
-| [**crypto-dashboard**](https://github.com/depst0r/crypto-dashboard) | Дашборд с данными по криптовалютам | HTML · CSS · JS |
-| [**krypto-landing**](https://github.com/depst0r/krypto-landing) | Адаптивный лендинг | HTML · CSS |
-| [**typescript-todo-app**](https://github.com/depst0r/typescript-todo-app) | To-do приложение на TypeScript | TypeScript · SCSS |
-| [**ai-agent-team**](https://github.com/depst0r/ai-agent-team) | Эксперименты с AI-агентами | TypeScript |
+| Проект | Что это |
+|:--|:--|
+| 🤖 [**ai-code-explainer**](https://github.com/depst0r/ai-code-explainer) · [**demo**](https://ai-code-explainer-ochre.vercel.app) | ИИ-инструмент, который объясняет код: вставляешь код или ссылку на файл с GitHub, выбираешь режим (объяснить, найти баги, улучшить, разбор построчно). **Next.js · React · TypeScript · Tailwind** |
+| 👥 [**ai-agent-team**](https://github.com/depst0r/ai-agent-team) | Мультиагентный чат: несколько ИИ-агентов, каждый отвечает в своей роли, ответы приходят потоком. **TypeScript** |
+| 📱 [**ai-agent-mobile**](https://github.com/depst0r/ai-agent-mobile) | Мобильная версия агентного чата: три агента (дизайнер, разработчик, тестировщик), ответы в Markdown. **React Native · Expo · TypeScript** |
+| 🧩 [**teamflow**](https://github.com/depst0r/teamflow) | Приложение для командной работы над проектами |
+| 🎬 [**cinevault**](https://github.com/depst0r/cinevault) | Каталог фильмов |
 
 ## 📈 Активность
 
